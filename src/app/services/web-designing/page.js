@@ -114,7 +114,7 @@ export default function ServicesPage() {
               {...heroItem(0.08)}
               className="inline-flex items-center gap-2 bg-[#E6F8F3] border border-[#B3EDDE] px-4 py-2 rounded-xl text-sm font-semibold text-[#187563] shadow-sm"
             >
-              ✨ Premium Agency Services
+              Website Design & UI/UX Services
             </motion.span>
 
             <motion.h1
@@ -122,11 +122,11 @@ export default function ServicesPage() {
               className="text-3xl sm:text-5xl font-black tracking-tight leading-[1.05]"
             >
               <span className="text-[#1C3636]">
-                Professional Website Design Services
+                Custom Website Design
               </span>
               {" "}
               <span className="text-[#1CA186]">
-                for Growing Businesses
+                Built Around Your Business
               </span>
             </motion.h1>
 
@@ -134,7 +134,7 @@ export default function ServicesPage() {
               {...heroItem(0.25)}
               className="text-base md:text-lg text-slate-600 max-w-2xl leading-relaxed font-normal"
             >
-              We provide professional website design services for businesses that need a clear, credible, and easy-to-use online presence. Our work includes custom website design, responsive web design, UI/UX design, landing page design, and website redesign. Each page is planned around your audience, business goals, and the information visitors need to take the next step. We focus on clear layouts, accessible navigation, consistent branding, and mobile-friendly experiences across screen sizes.
+              Need a website that looks professional and is easy for customers to use? We design custom business websites, responsive layouts, landing pages, and e-commerce experiences around your brand and goals. From clear page structure to intuitive navigation, every design decision helps visitors understand your services and take the next step.
             </motion.p>
 
             <motion.div
@@ -155,7 +155,7 @@ export default function ServicesPage() {
                 onClick={() => setIsPopupOpen(true)}
                 className="bg-slate-50 border-2 border-slate-200 text-[#1C3636] px-5 py-3 rounded-xl font-bold hover:border-[#1C3636] hover:bg-white transition-all duration-300 cursor-pointer"
               >
-                Book a Strategy Call
+                Discuss Your Website
               </button>
             </motion.div>
 
@@ -165,7 +165,7 @@ export default function ServicesPage() {
             >
               <p className="text-[#E5AC2D] font-bold text-lg">★★★★★</p>
               <p className="text-sm text-slate-700 font-medium">
-                Trusted by Growing SaaS & Enterprise Businesses
+                Thoughtful design for clear, customer-friendly websites
               </p>
             </motion.div>
           </div>
@@ -189,10 +189,10 @@ export default function ServicesPage() {
 
               <div className="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur-md p-4 rounded-xl border border-white/20 shadow-lg space-y-0.5">
                 <p className="text-xs font-mono uppercase text-[#1CA186] font-bold">
-                  // Strategic Growth Platform
+                  // Website Design & UI/UX
                 </p>
                 <p className="text-xs text-gray-700 font-medium mt-0.5">
-                  High-converting digital experiences engineered for scale
+                  Clear, responsive layouts designed around your customers
                 </p>
               </div>
             </motion.div>
@@ -208,9 +208,9 @@ export default function ServicesPage() {
         <div className="max-w-[1280px] mx-auto space-y-12 relative z-10">
           <div className="text-center max-w-3xl mx-auto space-y-4 pb-4">
             <h2 className="text-3xl sm:text-5xl font-black tracking-tight">
-              <span className="text-[#F9FAFA]">Website Design Services </span>
+              <span className="text-[#F9FAFA]">Website Design That </span>
               <span className="bg-gradient-to-r from-emerald-400 to-teal-200 bg-clip-text text-transparent">
-                for Clear, Usable Websites
+                Makes Your Business Clear Online
               </span>
             </h2>
           </div>
@@ -219,44 +219,44 @@ export default function ServicesPage() {
             {[
               {
                 icon: Sparkles,
-                title: "Premium Brand Experiences",
-                desc: "Built to elevate perception and build trust instantly",
-                highlight: "🎨 Premium Brand Experiences — Built to elevate perception and build trust instantly",
+                title: "Consistent Brand Presentation",
+                desc: "A visual style that reflects your business and builds confidence",
+                highlight: "🎨 Consistent Brand Presentation — A visual style that reflects your business and builds confidence",
                 href: "/services/web-designing"
               },
               {
                 icon: Shield,
-                title: "Frictionless User Journeys",
-                desc: "Every click guided toward action",
-                highlight: "⚡ Frictionless User Journeys — Every click guided toward action",
+                title: "Simple Website Navigation",
+                desc: "Help visitors find information and take the next step",
+                highlight: "⚡ Simple Website Navigation — Help visitors find information and take the next step",
                 href: "/services/web-designing"
               },
               {
                 icon: Rocket,
-                title: "Seamless Cross-Device Website Design",
-                desc: "Flawless experiences, every screen, every time",
-                highlight: "📱 Seamless Cross-Device Website Design — Flawless experiences, every screen, every time",
+                title: "Responsive Website Layouts",
+                desc: "Layouts that adapt to mobile, tablet, and desktop screens",
+                highlight: "📱 Responsive Website Layouts — Layouts that adapt to mobile, tablet, and desktop screens",
                 href: "/services/web-designing"
               },
               {
                 icon: Layers,
-                title: "Conversion-Driven Interfaces",
-                desc: "Website Designed to turn visitors into paying customers",
-                highlight: "🎯 Conversion-Driven Interfaces — Website Designed to turn visitors into paying customers",
+                title: "Clear Calls to Action",
+                desc: "Make it easy for visitors to enquire, book, or buy",
+                highlight: "🎯 Clear Calls to Action — Make it easy for visitors to enquire, book, or buy",
                 href: "/services/web-designing"
               },
               {
                 icon: Monitor,
-                title: "Authority-Building Visual Systems",
-                desc: "Position your brand as the obvious choice",
-                highlight: "🚀 Authority-Building Visual Systems — Position your brand as the obvious choice",
+                title: "Consistent Visual Design",
+                desc: "Use consistent colors, typography, and page elements",
+                highlight: "🚀 Consistent Visual Design — Use consistent colors, typography, and page elements",
                 href: "/services/web-designing"
               },
               {
                 icon: PenTool,
-                title: "Memorable Customer Experiences",
-                desc: "Website Designs that keep you top of mind",
-                highlight: "✨ Memorable Customer Experiences — Website Designs that keep you top of mind",
+                title: "User-Focused Experiences",
+                desc: "Make browsing your website simple and comfortable",
+                highlight: "✨ User-Focused Experiences — Make browsing your website simple and comfortable",
                 href: "/services/web-designing"
               }
             ].map((item, idx) => (
@@ -298,7 +298,7 @@ export default function ServicesPage() {
         </div>
       </motion.section>
 
-      {/* 3. SERVICE OVERVIEW */}
+            {/* 3. SERVICE OVERVIEW */}
       <motion.section
         className="pt-6 pb-6 px-6 sm:px-6 lg:px-8 bg-white text-[#1C3636]"
         {...sectionMotion('editorial')}
@@ -316,24 +316,24 @@ export default function ServicesPage() {
                 </span>
                 {" "}
                 <span className="text-[#1CA186]">
-                  That Supports Your Business Goals
+                  That Fits Your Business Goals
                 </span>
               </h2>
 
               <p className="text-lg text-slate-600 leading-relaxed">
-                A professional business website should make it easy for visitors to understand what you offer, find important information, and contact your team. We plan website layouts around your services, audience, and business priorities.
+                Your website is often where potential customers first learn about your business. It should explain what you offer, answer common questions, and make it simple to contact you. We plan each page around your services, audience, and main business goals.
               </p>
 
               <p className="text-base text-slate-600 leading-relaxed">
-                Our website design process considers page structure, visual consistency, navigation, and mobile usability. Whether you need a new business website, a landing page, or a redesign, we focus on creating a clear and consistent experience for your visitors.
+                Our website design service covers page planning, responsive layouts, visual consistency, and user-friendly navigation. Whether you need a new business website, a focused landing page, or a website redesign, we create a structure that helps visitors move through your content with ease.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                 {[
-                  "CUSTOM WEBSITE DESIGN",
-                  "RESPONSIVE PAGE LAYOUTS",
-                  "USER-FRIENDLY NAVIGATION",
-                  "CONSISTENT BRANDING"
+                  "CUSTOM BUSINESS WEBSITES",
+                  "MOBILE-FRIENDLY DESIGN",
+                  "CLEAR WEBSITE NAVIGATION",
+                  "CONSISTENT BRAND STYLE"
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center gap-3">
                     <div className="w-5 h-5 rounded-full bg-[#1CA186]/15 flex items-center justify-center shrink-0">
@@ -390,10 +390,10 @@ export default function ServicesPage() {
                 <div className="absolute bottom-6 left-6 right-6 text-white flex items-center justify-between">
                   <div>
                     <p className="text-xs font-mono tracking-widest text-emerald-300 uppercase font-bold">
-                      // Website Design Focus
+                      // Design Built Around Users
                     </p>
                     <p className="text-base font-bold">
-                      Clear layouts and practical user experiences
+                      Clear pages and easy-to-use navigation
                     </p>
                   </div>
                 </div>
@@ -425,7 +425,7 @@ export default function ServicesPage() {
             </div>
 
             <p className="text-emerald-100/70 text-sm font-mono max-w-sm">
-              Strategic Website Design Solutions for Different Business Needs
+              Website design options for businesses, services, and online stores
             </p>
           </div>
 
@@ -434,70 +434,70 @@ export default function ServicesPage() {
               {
                 icon: Sparkles,
                 title: "Custom Website Design",
-                desc: "Bespoke web architecture tailored to reflect brand leadership, engage modern audiences, and establish high-converting digital authority.",
+                desc: "A custom website layout shaped around your brand, services, audience, and business objectives.",
                 highlight: "🎨 Custom Website Design — Bespoke web architecture tailored to reflect brand leadership and digital authority",
                 href: "/services/web-designing"
               },
               {
                 icon: Shield,
                 title: "Responsive Web Design",
-                desc: "Layouts that adapt to desktop, tablet, and mobile screens so visitors can use your website on their preferred device.",
+                desc: "Responsive layouts that make your website easy to browse on phones, tablets, laptops, and desktop screens.",
                 highlight: "⚡ Responsive Web Design — Scalable component libraries built to accelerate product development",
                 href: "/services/web-designing"
               },
               {
                 icon: Rocket,
                 title: "UI/UX Website Design",
-                desc: "Clear page structures, intuitive navigation, and user-friendly interactions that help visitors find information without confusion.",
+                desc: "Thoughtful page structure and intuitive navigation help visitors understand your content and find what they need.",
                 highlight: "📱 UI/UX Website Design — Data-backed user journey mapping designed to eliminate friction points",
                 href: "/services/web-designing"
               },
               {
                 icon: Layers,
                 title: "Landing Page Website Design",
-                desc: "Focused landing pages for services, campaigns, and product offers, with clear messaging and visible calls to action.",
+                desc: "Focused landing pages for a service, product, or campaign, with concise messaging and a clear next step.",
                 highlight: "🎯 Landing Page Website Design — Targeted landing pages engineered for rapid lead acquisition",
                 href: "/services/web-designing"
               },
               {
                 icon: Monitor,
                 title: "Business Website Design",
-                desc: "Professional multi-page websites that explain your services, introduce your business, and make it easy for customers to get in touch.",
+                desc: "Multi-page websites that introduce your business, explain your services, and give potential customers a simple way to contact you.",
                 highlight: "🚀 Business Website Design — Sophisticated web portals structured for enterprise credibility",
                 href: "/services/web-designing"
               },
               {
                 icon: PenTool,
                 title: "E-commerce Website Design",
-                desc: "Product pages and shopping layouts designed to make browsing, product selection, and checkout straightforward.",
+                desc: "Store layouts with organized product pages and a straightforward shopping journey from browsing to checkout.",
                 highlight: "✨ E-commerce Website Design — Frictionless shopping experiences engineered for high conversion",
                 href: "/services/web-designing"
               },
               {
                 icon: Sparkles,
                 title: "Website Redesign",
-                desc: "Updating an outdated website with a clearer structure, refreshed visual design, improved usability, and responsive page layouts.",
+                desc: "Refresh an outdated website with an updated visual style, clearer content structure, improved navigation, and responsive layouts.",
                 highlight: "🔄 Website Transformation — Re-architecting outdated legacy websites into ultra-fast platforms",
                 href: "/services/web-designing"
               },
               {
                 icon: Shield,
                 title: "Website Wireframes and Prototypes",
-                desc: "Page plans and clickable prototypes that help review website structure and user journeys before development.",
+                desc: "Plan page layouts and user journeys with wireframes and prototypes before the website moves into development.",
                 highlight: "📐 Interactive Wireframes — Clickable prototypes that allow you to test user flows and validate ideas",
                 href: "/services/web-designing"
               },
               {
                 icon: Rocket,
                 title: "Website Design Systems",
-                desc: "Reusable colors, typography, spacing, and interface components that keep website pages visually consistent.",
+                desc: "Define reusable colors, typography, spacing, and interface elements to keep every page visually consistent.",
                 highlight: "🎨 Website Design Systems — Comprehensive brand guidelines designed for seamlessly unified presentation",
                 href: "/services/web-designing"
               },
               {
                 icon: Layers,
                 title: "Website Usability Improvements",
-                desc: "Practical improvements to page clarity, navigation, readability, and calls to action based on user needs.",
+                desc: "Improve page readability, navigation, content hierarchy, and calls to action to make the website easier to use.",
                 highlight: "📈 Conversion Rate Optimization — Continuous enhancements driven by live heatmap analytics",
                 href: "/services/web-designing"
               }
@@ -578,7 +578,7 @@ export default function ServicesPage() {
             </h2>
 
             <p className="text-sm sm:text-base text-gray-600 font-normal leading-relaxed">
-              Professional website design gives your business a consistent online presence and helps visitors understand your services. Responsive layouts, readable content, and simple navigation also make it easier for people to use your website on different devices.
+              A well-planned website helps people understand your business and find the information they need. Clear content, readable typography, responsive layouts, and simple navigation create a more useful experience across devices.
             </p>
           </div>
 
@@ -599,7 +599,7 @@ export default function ServicesPage() {
                 </h3>
 
                 <p className="text-sm sm:text-base text-gray-600 leading-relaxed font-normal">
-                  Position your business as the credible, trustworthy, professional choice from the very first interaction.
+                  Present your business clearly with a consistent visual identity and professional page layouts.
                 </p>
               </div>
 
@@ -615,7 +615,7 @@ export default function ServicesPage() {
                   Influence Customer Decisions
                 </h4>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                  Shape perception and build buyer confidence through intentional, strategic visual communication.
+                  Use clear messaging and consistent design to help visitors understand your value.
                 </p>
               </div>
 
@@ -624,7 +624,7 @@ export default function ServicesPage() {
                   Drive Deeper Engagement
                 </h4>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                  Create experiences that capture attention, invite exploration, and keep visitors invested in your brand.
+                  Organize content and navigation so visitors can explore your services without unnecessary friction.
                 </p>
               </div>
 
@@ -634,7 +634,7 @@ export default function ServicesPage() {
                     Maximize Conversions & Revenue
                   </h4>
                   <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                    Remove every point of friction and build clear pathways that turn visitors into loyal, paying customers.
+                    Make important actions easier to find with clear page sections, helpful information, and visible calls to action.
                   </p>
                 </div>
                 <span className="text-sm font-bold text-[#1CA186] group-hover:translate-x-1 transition-transform">→</span>
@@ -645,7 +645,7 @@ export default function ServicesPage() {
                   Differentiate Your Brand
                 </h4>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                  Stand apart from competitors with a distinctive digital presence built entirely around your unique value.
+                  Show what makes your business different through a website that reflects your brand and services.
                 </p>
               </div>
 
@@ -654,7 +654,7 @@ export default function ServicesPage() {
                   Build Lasting Brand Recall
                 </h4>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                  Create unforgettable experiences that strengthen recognition and keep your business top of mind long after the visit.
+                  Build a consistent online presence with a visual style customers can recognize across your website.
                 </p>
               </div>
             </div>
@@ -672,7 +672,8 @@ export default function ServicesPage() {
           </div>
         </div>
       </motion.section>
-            {/* 6. OUR WEBSITE DESIGN PROCESS */}
+
+                  {/* 6. OUR WEBSITE DESIGN PROCESS */}
       <motion.section
         className="pt-6 pb-6 px-6 sm:px-6 lg:px-8 bg-[#1C3636] text-[#F9FAFA] relative overflow-hidden"
         {...sectionMotion('panorama')}
@@ -696,7 +697,7 @@ export default function ServicesPage() {
               </h2>
 
               <p className="text-xs sm:text-sm md:text-base text-gray-300 font-normal leading-relaxed border-l-2 border-[#1CA186] pl-4 py-1">
-                A Clear Website Design Process Built for Real, Measurable Results
+                A structured process from the first discussion to final design review
               </p>
             </div>
 
@@ -719,7 +720,7 @@ export default function ServicesPage() {
                 title: "Business and Audience Research",
                 summary: "Understanding your services, target audience, website goals, and the information visitors need.",
                 duration: "Week 1",
-                deliverable: "Strategic Brand Audit & Market Intelligence Blueprint",
+                deliverable: "Project goals, audience, and content requirements",
                 img: "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=800&q=80"
               },
               {
@@ -727,7 +728,7 @@ export default function ServicesPage() {
                 title: "Website Structure and Planning",
                 summary: "Organizing pages, navigation, content sections, and calls to action before visual design begins.",
                 duration: "Week 2",
-                deliverable: "UX Architecture Roadmap & Conversion Funnel Plan",
+                deliverable: "Sitemap, page structure, and navigation plan",
                 img: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80"
               },
               {
@@ -735,7 +736,7 @@ export default function ServicesPage() {
                 title: "Wireframes and UI/UX Design",
                 summary: "Creating page layouts and user flows that make information easy to find and actions easy to complete.",
                 duration: "Week 3",
-                deliverable: "Interactive Wireframes & Information Architecture",
+                deliverable: "Wireframes and user-flow plans",
                 img: "https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=800&q=80"
               },
               {
@@ -743,7 +744,7 @@ export default function ServicesPage() {
                 title: "Visual Website Design",
                 summary: "Applying your brand colors, typography, imagery, and interface elements to create a consistent website design.",
                 duration: "Week 4-5",
-                deliverable: "High-Fidelity UI System & Visual Guidelines",
+                deliverable: "Approved page designs and visual direction",
                 img: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80"
               },
               {
@@ -751,7 +752,7 @@ export default function ServicesPage() {
                 title: "Responsive Design Review",
                 summary: "Reviewing page layouts, readability, navigation, and display across common screen sizes.",
                 duration: "Week 6",
-                deliverable: "Usability Testing & Micro-Interaction Polish",
+                deliverable: "Responsive layout and usability review",
                 img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
               },
               {
@@ -759,7 +760,7 @@ export default function ServicesPage() {
                 title: "Final Review and Launch Preparation",
                 summary: "Checking design details and preparing approved page designs and assets for development or launch.",
                 duration: "Ongoing",
-                deliverable: "Production Asset Handoff & Scaling Support",
+                deliverable: "Final design files and handoff notes",
                 img: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
               }
             ].map((item, idx) => (
@@ -825,10 +826,10 @@ export default function ServicesPage() {
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-between gap-6">
             <div className="space-y-1 text-center sm:text-left">
               <h4 className="text-base sm:text-lg font-bold text-white">
-                Ready to apply this framework to your product?
+                Planning a new website or redesign?
               </h4>
               <p className="text-xs text-gray-400">
-                Book a strategy session with our lead architects to review your roadmap.
+                Tell us about your business, website goals, and the pages you need.
               </p>
             </div>
 
@@ -867,7 +868,7 @@ export default function ServicesPage() {
             </h2>
 
             <p className="text-xs sm:text-sm text-gray-600 font-medium leading-relaxed">
-              Every Website Design Decision Should Support Usability and Clarity
+              Design choices should make your website clearer and easier to use
             </p>
           </div>
 
@@ -881,7 +882,7 @@ export default function ServicesPage() {
                     Human-Centered Thinking
                   </h3>
                   <p className="text-xs sm:text-sm text-gray-300 leading-relaxed font-normal">
-                    Creating experiences that resonate with real people, real needs, and real buying decisions.
+                    Designing around the questions, needs, and expectations of your visitors.
                   </p>
                 </div>
 
@@ -904,7 +905,7 @@ export default function ServicesPage() {
                   Strategic Creativity
                 </h3>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                  Blending innovation, psychology, and design principles to influence behavior and drive outcomes.
+                  Combining visual creativity with practical layouts and clear communication.
                 </p>
               </div>
 
@@ -913,7 +914,7 @@ export default function ServicesPage() {
                   Consistent Brand Presence
                 </h3>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                  Building unified experiences that strengthen trust, recognition, and client confidence.
+                  Keeping colors, typography, imagery, and page elements consistent across the website.
                 </p>
               </div>
             </div>
@@ -925,7 +926,7 @@ export default function ServicesPage() {
                     Performance-Focused Execution
                   </h3>
                   <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                    Website Designing with engagement, usability, and conversions — not just aesthetics — at the core.
+                    Balancing appearance, usability, accessibility, and clear calls to action.
                   </p>
                 </div>
 
@@ -948,7 +949,7 @@ export default function ServicesPage() {
                   Future-Ready Standards
                 </h3>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                  Developing scalable design systems built to evolve as your business grows.
+                  Using flexible design patterns that can support new pages and changing business needs.
                 </p>
               </div>
 
@@ -957,14 +958,15 @@ export default function ServicesPage() {
                   A Growth-Obsessed Mindset
                 </h3>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                  Every project is approached with one single goal: your business's success and satisfaction.
+                  Every design decision is guided by your project goals and the needs of your customers.
                 </p>
               </div>
             </div>
           </div>
         </div>
       </motion.section>
-            {/* 8. WHY BUSINESSES CHOOSE US */}
+
+                  {/* 8. WHY BUSINESSES CHOOSE US */}
       <motion.section
         className="pt-6 pb-6 px-6 sm:px-6 lg:px-8 bg-[#1C3636] text-[#F9FAFA] relative overflow-hidden"
         {...sectionMotion('reveal')}
@@ -987,7 +989,7 @@ export default function ServicesPage() {
               </h2>
 
               <p className="text-xs sm:text-sm text-gray-200 font-normal leading-relaxed">
-                Website Design Focused on Usability and Clarity
+                A Website Design Process Focused on Your Business
               </p>
             </div>
           </div>
@@ -1006,7 +1008,7 @@ export default function ServicesPage() {
                 </h3>
 
                 <p className="text-xs text-gray-300 leading-relaxed font-normal">
-                  We consider your business goals, audience, content, and brand before creating page layouts. The result is a website design plan that supports clear communication, consistent presentation, and straightforward navigation.
+                  We start by understanding your business, audience, content, and priorities. Then we plan page layouts and visual elements to make your website clear, consistent, and straightforward to navigate.
                 </p>
               </div>
 
@@ -1016,7 +1018,7 @@ export default function ServicesPage() {
                     Ready to Make the Shift?
                   </h4>
                   <p className="text-xs text-gray-300 leading-relaxed font-normal">
-                    See how solutions can transform your business results.
+                    Discuss the changes that could make your website more useful for customers.
                   </p>
                 </div>
 
@@ -1035,19 +1037,19 @@ export default function ServicesPage() {
               {[
                 {
                   title: "Strategic Approach",
-                  desc: "Every decision is driven by business objectives, customer behavior, and measurable, bottom-line results."
+                  desc: "Website structure and design choices are based on your goals, audience, and required features."
                 },
                 {
                   title: "Tailored Experiences",
-                  desc: "No generic templates. No one-size-fits-all solutions. Every project is built around your goals and your clients."
+                  desc: "Your pages are planned around your brand, services, content, and customer needs."
                 },
                 {
                   title: "User Experience Expertise",
-                  desc: "We create intuitive experiences that strengthen engagement, build trust, and encourage action."
+                  desc: "We focus on readable content, clear navigation, responsive layouts, and useful calls to action."
                 },
                 {
                   title: "A Genuine Long-Term Partnership",
-                  desc: "We measure our success by yours — staying invested in your growth and satisfaction long after launch."
+                  desc: "We provide a clear handoff so you can review, maintain, and continue improving your website."
                 }
               ].map((item, idx) => (
                 <div
@@ -1093,9 +1095,9 @@ export default function ServicesPage() {
               </span>
 
               <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.1] text-gray-900">
-                <span className="text-[#1C3636]">Need Professional</span>
+                <span className="text-[#1C3636]">Need a</span>
                 {" "}
-                <span className="text-[#1CA186]">Website Design for</span>
+                <span className="text-[#1CA186]">Website Design That Fits</span>
                 {" "}
                 <span className="text-[#0F766E]">Your Business</span>
                 {" "}
@@ -1103,17 +1105,17 @@ export default function ServicesPage() {
               </h2>
 
               <p className="text-sm sm:text-base text-gray-600 leading-relaxed max-w-2xl mx-auto">
-                Need a new website or an update to your current one? We provide custom website design, responsive web design, UI/UX design, landing page design, and website redesign to help your business present its services clearly online.
+                Whether you are starting from scratch or improving an existing website, we can help with custom business websites, responsive design, UI/UX, landing pages, e-commerce layouts, and website redesign. Let’s plan a website that presents your business clearly and works well across devices.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 max-w-3xl mx-auto pt-2 pb-2 text-left">
                 {[
-                  "Strategy-Driven Website Design Solutions",
-                  "Premium User Experience Standards",
-                  "Brand Authority & Market Positioning",
-                  "Conversion-Focused Experiences",
-                  "Scalable & Future-Ready Systems",
-                  "Long-Term Growth Partnership & Client Satisfaction"
+                  "Website Design Planned Around Your Goals",
+                  "User-Friendly Page Layouts",
+                  "Consistent Brand Presentation",
+                  "Clear Calls to Action",
+                  "Responsive, Flexible Design",
+                  "Clear Project Communication and Handoff"
                 ].map((feature, i) => (
                   <div
                     key={i}
@@ -1127,7 +1129,7 @@ export default function ServicesPage() {
 
               <div className="pt-2">
                 <p className="text-sm font-bold text-[#1CA186] uppercase tracking-wider">
-                  Let’s Plan Your Website Design Project
+                  Let’s Discuss Your Website Requirements
                 </p>
               </div>
 
@@ -1137,7 +1139,7 @@ export default function ServicesPage() {
                   onClick={() => setIsPopupOpen(true)}
                   className="bg-[#1CA186] hover:bg-[#147863] text-white font-bold text-sm px-5 py-3 rounded-xl transition-all duration-300 shadow-xl shadow-[#1CA186]/20 flex items-center gap-2 cursor-pointer"
                 >
-                  <span>Schedule a Free Consultation</span>
+                  <span>Discuss Your Project</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
 
@@ -1146,7 +1148,7 @@ export default function ServicesPage() {
                   onClick={() => setIsPopupOpen(true)}
                   className="bg-gray-100 hover:bg-gray-200 text-gray-900 border border-gray-200 text-sm font-bold px-5 py-3 rounded-xl transition-all duration-300 backdrop-blur-md cursor-pointer"
                 >
-                  Start Your Website Design Project Today
+                  Get Started With Your Website
                 </button>
               </div>
             </div>
