@@ -24,7 +24,7 @@ const CATEGORIES = [
   "BLOG-WRITING",
 ];
 
-export default function BlogClient({ initialBlogs = [] }) {
+export default function BlogsClient({ initialBlogs = [] }) {
   const [blogs, setBlogs] = useState(
     Array.isArray(initialBlogs) ? initialBlogs : []
   );

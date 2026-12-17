@@ -1,5 +1,5 @@
 
-import BlogClient from "./BlogClient";
+import BlogsClient from "./BlogsClient";
 
 const SITE_URL = "https://digital-agency-rouge-sigma.vercel.app";
 
@@ -63,5 +63,5 @@ async function getBlogs() {
 export default async function Page() {
   const blogs = await getBlogs();
 
-  return <BlogClient initialBlogs={blogs} />;
+  return <BlogsClient initialBlogs={blogs} />;
 }

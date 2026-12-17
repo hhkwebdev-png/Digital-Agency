@@ -1,4 +1,4 @@
-import WebDevelopmentServicePage from "./WebDevelopmentServicePage";
+import WebDevelopmentClient from "./WebDevelopmentClient ";
 
 export const metadata = {
   title: "Web Development Services | Custom Website Development",
@@ -22,5 +22,5 @@ export const metadata = {
 };
 
 export default function Page() {
-  return <WebDevelopmentServicePage />;
+  return <WebDevelopmentClient />;
 }
